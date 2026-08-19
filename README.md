@@ -68,22 +68,6 @@
 - ⚙️ Foco em **estruturas de dados, algoritmos** e **otimização de complexidade (Big O)**
 - 🎯 Aborda **recursão, programação dinâmica, grafos (BFS/DFS)** e manipulação de dados
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=diogolzago&theme=tokyonight&hide_border=true" />
-</div>
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diogolzago/diogolzago/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/diogolzago/diogolzago/output/github-contribution-grid-snake.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/diogolzago/diogolzago/output/github-contribution-grid-snake.svg" />
-</picture>
-
----
-
 ## 🔗 Conecte-se comigo
 
 <div align="left">
