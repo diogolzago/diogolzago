@@ -6,11 +6,11 @@
 
 ## 👨‍💻 Sobre mim
 
-- 🎓 Graduando **Ciência da Computação** na **PUCRS**
-- ☕ Explorando o universo da programação com foco em **Java** e **Python**
-- 🧩 Sempre em busca de novos desafios — do alto nível ao baixo nível
-- 🎬 Criador do **Pipoca & Guaraná** — catálogo de filmes/séries feito em Java
-- 🤖 Estudando e implementando modelos de Machine e Deep Learning (MALTA)
+- 🎓 Graduando em **Ciência da Computação** na **PUCRS** — Porto Alegre, RS
+- 🔬 Bolsista de Iniciação Científica no **[MALTA Lab](https://github.com/Malta-Lab)**, pesquisando **Deep Learning aplicado a imagens médicas**
+- 📄 Primeiro autor do artigo *Evaluation of Denoising Architectures on a Reconstructed Ultra-Low-Dose CT Dataset* (**ENIAC 2026**)
+- ☕ Programo principalmente em **Python** e **Java**, e exploro baixo nível com **C/C++**
+- 🧩 Participante da **Liga de Algoritmos da PUCRS**
 
 ---
 
@@ -18,15 +18,12 @@
 
 <div align="left">
 
-**Linguagens dominadas:**
+**Linguagens:**
 
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-
-**Aprendendo:**
-
 <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/Assembly-6E4C13?style=for-the-badge&logo=assemblyscript&logoColor=white" />
 
 **Ferramentas:**
@@ -52,21 +49,44 @@
 
 ## 📌 Projetos em Destaque
 
-### 🎬 [TF-POO — Pipoca & Guaraná](https://github.com/diogolzago/TF-POO)
-> Aplicativo de catálogo de filmes e séries inspirado em plataformas de streaming (Netflix, HBO).
+### 🩻 [ULDCT Denoising Eval](https://github.com/diogolzago/uldct-denoising-eval)
+> Benchmark de **10 arquiteturas de denoising** em tomografia computadorizada de ultra-baixa dose (10% da dose) — código do artigo publicado no **ENIAC 2026**.
 
-- 💡 Desenvolvido como trabalho final de **Programação Orientada a Objetos**
+- 🧠 Compara CNNs, GANs, Transformers e modelos de **difusão** (RED-CNN, CTformer, CoreDiff, NEED, ...)
+- 🔥 Implementado em **Python + PyTorch**, com pipeline de treino/avaliação compartilhado entre todos os modelos
+- 📊 Métricas **SSIM, PSNR e RMSE**; melhor resultado: **CoreDiff** (SSIM 0.8385 / PSNR 27.40 dB)
+- 🔁 Foco em **reprodutibilidade**: mesmo split de pacientes, pré-processamento e métricas para todos
+
+### 🔍 [Detector de Copy-Move em Imagens](https://github.com/diogolzago/Trabalho_I_Baixo_N-vel)
+> Programa em **C** que detecta regiões clonadas dentro de uma mesma imagem JPG (*copy-move forgery*).
+
+- 🧱 Extração de blocos 8×8 com **hash quantizado**, tolerante à compressão JPG
+- 🗳️ **Votação por deslocamento** para separar cópias reais de texturas repetidas
+- 🖼️ Gera uma imagem de saída destacando a região original e a cópia
+
+### 🎬 [Pipoca & Guaraná](https://github.com/diogolzago/TF-POO)
+> Catálogo de filmes e séries inspirado em plataformas de streaming — trabalho final de **Programação Orientada a Objetos**.
+
 - 🖥️ Interface gráfica com **Java Swing**
-- ⚙️ Utiliza **Streams, Lambda, Collections** e persistência em **CSV**
-- 🎯 Funcionalidades: cadastro, filtros, ordenação e estatísticas dinâmicas
+- ⚙️ **Streams, Lambdas, Collections** e persistência em **CSV**
+- 🎯 Cadastro, filtros, ordenação e estatísticas dinâmicas
 
 ### 🧑‍💻 [Code Exercises](https://github.com/diogolzago/Code_Exercises)
-> Exercícios e práticas de programação disponibilizados e aplicados na Liga de Algoritmos - PUCRS.
+> Exercícios de programação competitiva da **Liga de Algoritmos - PUCRS**, em **Java**.
 
-- 💡 Desenvolvimento de **raciocínio lógico e resolução de problemas** em programação competitiva
-- 🖥️ Implementado em **Java**, organizado por desafio
-- ⚙️ Foco em **estruturas de dados, algoritmos** e **otimização de complexidade (Big O)**
-- 🎯 Aborda **recursão, programação dinâmica, grafos (BFS/DFS)** e manipulação de dados
+- ⚙️ Estruturas de dados, algoritmos e **otimização de complexidade (Big O)**
+- 🎯 Recursão, **programação dinâmica**, grafos (**BFS/DFS**) e manipulação de dados
+
+---
+
+## 🐍 Contribuições
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/diogolzago/diogolzago/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Animação da cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/diogolzago/diogolzago/output/github-contribution-grid-snake.svg" />
+</picture>
+
+---
 
 ## 🔗 Conecte-se comigo
 
@@ -74,7 +94,7 @@
   <a href="https://www.linkedin.com/in/diogo-luiz-zago-51a223367/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="mailto:d.zago002@edu.pucrs.br">
-  <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMCA0SDRjLTEuMSAwLTIgLjktMiAydjEyYzAgMS4xLjkgMiAyIDJoMTZjMS4xIDAgMi0uOSAyLTJWNmMwLTEuMS0uOS0yLTItMnptMCA0bC04IDUtOC01VjZsOCA1IDgtNXYyeiIvPjwvc3ZnPg==&logoColor=white" />
+  <a href="mailto:diogoluizago@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 </div>
